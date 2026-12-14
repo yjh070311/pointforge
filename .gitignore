@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+.env
+.env.local
+crates/pointforge-core/target/
+src/engine/wasm-pkg/

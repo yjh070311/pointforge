@@ -1,0 +1,31 @@
+{
+  "name": "pointforge",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Local browser-based Point Cloud / 3D / RGB-D inspector, processor, converter, and WebCodecs 360° / split-screen studio recorder.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "fast-png": "^6.4.0",
+    "lucide-react": "^0.469.0",
+    "mp4-muxer": "^5.1.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.171.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/three": "^0.171.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8"
+  }
+}
